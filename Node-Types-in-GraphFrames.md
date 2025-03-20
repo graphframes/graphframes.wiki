@@ -4,8 +4,8 @@ The purpose of this document is to reason through the addition of node types to 
 
 As of version 0.8.4 there is no distinction between types of node in GraphFrames. There is support for different edge types using the `relationship` field.
 
-Node required columns: `id`
-Edge required columns: `src`, `dst`, `relationship`
+* Node required columns: `id`
+* Edge required columns: `src`, `dst`, `relationship`
 
 ## GraphFrames with Types
 
