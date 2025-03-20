@@ -47,7 +47,7 @@ assert (
 
 ## GraphFrames with Types
 
-The addition of a [required or optional] `type` field to vertices would work much like `relationships` for edges.
+The addition of am [optional or required] `type` field to vertices would work much like `relationships` for edges.
 
 * Node required columns: `id`, `type`
 * Edge required columns: `src`, `dst`, `relationship`
