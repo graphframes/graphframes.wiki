@@ -1,9 +1,12 @@
+The purpose of this document is to reason through the addition of node types to GraphFrames.
+
 ## GraphFrames without Types
 
-As of version 0.8.4 there is no distinction between types in GraphFrames.
+As of version 0.8.4 there is no distinction between types of node in GraphFrames. There is support for different edge types using the `relationship` field.
 
-Required columns: `idk
+Node required columns: `id`
+Edge required columns: `src`, `dst`, `relationship`
 
 ## GraphFrames with Types
 
-The addition of a `type` field would work like relationships for edges.
+The addition of a `type` field to vertices would work much like `relationships` for edges. 
