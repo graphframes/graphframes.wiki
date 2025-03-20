@@ -9,4 +9,4 @@ As of version 0.8.4 there is no distinction between types of node in GraphFrames
 
 ## GraphFrames with Types
 
-The addition of a `type` field to vertices would work much like `relationships` for edges. 
+The addition of a [required or optional] `type` field to vertices would work much like `relationships` for edges. 
