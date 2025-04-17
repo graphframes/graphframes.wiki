@@ -51,3 +51,19 @@ The addition of am [optional or required] `type` field to vertices would work mu
 
 * Node required columns: `id`, `type`
 * Edge required columns: `src`, `dst`, `relationship`
+
+## Type Utilities
+
+Once nodes and edges both have types, there are useful utilities we can build:
+
+### `GraphFrames.typeDegree()`, `GraphFrame.typeInDegree()` and `GraphFrame.typeOutDegree()`
+
+Type aware degree functions that compute the degree of a node partitioned by the relationship types on its edges or the `Type` of its neighbors nodes and returns these counts in a `MapType`. It might be useful to compute values for ALL edge relationships or node types and fill missing types with zeros. 
+
+Example usage:
+
+```python
+degree_maps = g.typeDegree(on="relationship")
+
+
+```
