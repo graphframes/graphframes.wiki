@@ -58,12 +58,23 @@ Once nodes and edges both have types, there are useful utilities we can build:
 
 ### `GraphFrames.typeDegree()`, `GraphFrame.typeInDegree()` and `GraphFrame.typeOutDegree()`
 
-Type aware degree functions that compute the degree of a node partitioned by the relationship types on its edges or the `Type` of its neighbors nodes and returns these counts in a `MapType`. It might be useful to compute values for ALL edge relationships or node types and fill missing types with zeros. 
+Type aware degree functions that compute the degree of a node partitioned by the relationship types on its edges or the `Type` of its neighbors nodes and returns these counts in a `MapType`. It might be useful to compute values for ALL edge relationships or node types and fill missing types with zeros. This method is recommended in the literature to replace triangle counts for clustering coefficients for highly connected graphs.
 
 Example usage:
 
 ```python
-degree_maps = g.typeDegree(on="relationship")
+degree_maps = g.typeDegree(on="relationship").show()
 
+root
+ |-- id: string (nullable = true)
+ |-- typeDegrees: map (nullable = true)
+ |    |-- key: string
+ |    |-- value: long
 
++-----+------------------------------------——-----————-----+
+|name |properties                                          |
++-----+--------------------------------------------————----+
+|<uuid1>|{friend -> 3, enemy -> 2, acquaintance -> 0}      |
+|<uuid2>|{friend -> 0, enemy -> 0, acquaintance -> 25}     |
++-----+--------------------------------------------————----+
 ```
